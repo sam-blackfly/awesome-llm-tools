@@ -191,6 +191,7 @@ Full autonomous agents that can plan, act, use tools, and run 24/7 without const
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Advanced frontend for character-based AI interactions | Self-hosted |
 | [Lobe Chat](https://github.com/lobehub/lobe-chat) | Modern design AI chat framework; support for multiple backends, plugins, and RAG | Docker / Vercel |
 | [ChatBox](https://github.com/ChatBoxAI/ChatBox) | User-friendly desktop client app for AI models (Ollama, OpenAI, Claude, etc.) | Windows/macOS/Linux |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace that coordinates specialized agents for research, code, and reviewable project files | macOS/Windows, MIT, compatible local model endpoints |
 | [PrivateGPT](https://github.com/zylon-ai/private-gpt) | Production-ready private document Q&A agent | 100% local |
 | [Dash (Agno)](https://github.com/agno-agi/dash) | Self-learning data / text-to-SQL agent grounded in 6 layers of context; inspired by OpenAI's internal impl | Built on Agno framework |
 | [visual-explainer](https://github.com/nicobailon/visual-explainer) | Agent skill that generates rich HTML pages and slide decks for diagrams, diff reviews, plan audits, and project recaps | Agent skill / tool |
