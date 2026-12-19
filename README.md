@@ -479,6 +479,7 @@ Designed for high-throughput, multi-user, and production API serving.
 | [Llama.cpp server](https://github.com/ggerganov/llama.cpp/tree/master/examples/server) | Built-in OpenAI-compatible HTTP server inside llama.cpp | Cross-platform CPU+GPU | Any |
 | [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | Agent-native LLM cost router; 15-dimension classifier routes to cheapest capable model in <1ms, 41+ providers, x402 micropayments | Any | Any |
 | [Portkey Gateway](https://github.com/Portkey-AI/gateway) | Unified API for 100+ open & closed-source models with caching, fallbacks, retries, load-balancing, and edge deployment | Any | Any |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted OpenAI- and Anthropic-compatible AI API gateway with key-pool failover and prepaid billing | Key-pool failover | Any |
 | [Nano-vLLM](https://github.com/GeeeekExplorer/nano-vllm) | Lightweight vLLM implementation built from scratch for minimal serving overhead | Least overhead | NVIDIA |
 | [gpustack](https://github.com/gpustack/gpustack) | Simple, scalable AI model deployment on GPU clusters; managing multiple nodes easily | Multi-node | NVIDIA/AMD |
 | [mini-sglang](https://github.com/sgl-project/mini-sglang) | Lightweight yet high-performance inference framework for LLMs based on SGLang | Fast serving | NVIDIA |
