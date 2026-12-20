@@ -470,6 +470,7 @@ Designed for high-throughput, multi-user, and production API serving.
 | [TGI (Text Generation Inference)](https://github.com/huggingface/text-generation-inference) | Hugging Face's production-grade Rust/Python server | Flash Attention, tensor parallelism | NVIDIA, AMD, Gaudi |
 | [flashinfer](https://github.com/flashinfer-ai/flashinfer) | High-performance kernel library for LLM serving | Kernel optimization | NVIDIA |
 | [SGLang](https://github.com/sgl-project/sglang) | Fast structured generation runtime with RadixAttention | Structured outputs | NVIDIA |
+| [SealedIn](https://sealedin.ai) | Privacy-focused API router for uncensored models and abliterated routes, without registration | OpenAI/Anthropic compatibility; prepaid inference; free MCP discovery | Managed cloud |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Unified OpenAI-compatible proxy for 100+ LLM providers | Provider routing | Cloud + Local |
 | [Triton Inference Server](https://github.com/triton-inference-server/server) | NVIDIA's enterprise multi-framework model serving | Multi-model, multi-GPU | NVIDIA |
 | [Ray Serve](https://github.com/ray-project/ray) | Scalable model serving via Ray distributed framework | Autoscaling | Any |
