@@ -315,6 +315,7 @@ Tools for systematic prompt engineering, evaluation, and automated optimization.
 |------|-------------|----------|
 | [DSPy](https://github.com/stanfordnlp/dspy) | Stanford's framework for programming (not prompting) LLMs — declarative, auto-optimized | Automatic |
 | [PromptFoo](https://github.com/promptfoo/promptfoo) | CLI/CI tool for testing, evaluating, and red-teaming prompts | Evaluation |
+| [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) | Measure AI responses and retrieve execution observations through MCP | Monitoring |
 | [Langfuse](https://github.com/langfuse/langfuse) | Open-source LLM observability with prompt management, tracing, evals | Monitoring |
 | [PromptLayer](https://promptlayer.com) | Prompt versioning, logging, and A/B testing SaaS | Management |
 | [LangSmith](https://smith.langchain.com) | LangChain's debugging, testing, and evaluation platform | Evaluation |
