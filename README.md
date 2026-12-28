@@ -597,7 +597,7 @@ Tools that are useful across multiple categories or don't fit neatly into a sing
 | [heretic](https://github.com/p-e-w/heretic) | Fully automatic censorship removal for language models | ![Stars](https://img.shields.io/github/stars/p-e-w/heretic?style=flat-square) | MIT |
 | [llama-swap](https://github.com/mostlygeek/llama-swap) | Reliable model swapping for local OpenAI compatible servers | ![Stars](https://img.shields.io/github/stars/mostlygeek/llama-swap?style=flat-square) | MIT |
 | [outlines](https://github.com/dottxt-ai/outlines) | Structured outputs and generation control for LLMs | ![Stars](https://img.shields.io/github/stars/dottxt-ai/outlines?style=flat-square) | Apache-2.0 |
-
+| [Hadj Studio Automation Kit & Sentinel Quant OS](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) | Self-hosted, air-gapped, zero-data-retention AI operating systems and FastAPI/n8n security audit MCP tooling for US, UK, Canada, and EU hedge funds, M&A legal teams, family offices, and enterprise CTOs ($2,500/mo fixed institutional license, no discounts; MIT open-source kit available). | ![Stars](https://img.shields.io/github/stars/hadjsaidaissa8-ctrl/hadj-studio-automation-kit?style=flat-square) | MIT |
 
 ---
 
